@@ -57,8 +57,8 @@ In order to parse the [RDF Turtle format](https://www.w3.org/TR/turtle/), we rec
 This data set is published trough these profiles:
 
 * [This publicly available GitHub wiki document](https://github.com/fylkesarkivet/PublicPlacenameWiki/wiki/Raw-data)
-* [Åpne offentlige data i Norge (data.norge.no)]()
-* [Felles datakatalog (fellesdatakatalog.brreg.no)]()
+* [Åpne offentlige data i Norge (data.norge.no)](https://data.norge.no/data/sogn-og-fjordane-fylkeskommune/metadata-om-stadnamn-fr%C3%A5-fylkesarkivet-i-sogn-og-fjordane)
+* TODO: Felles datakatalog (fellesdatakatalog.brreg.no)
 
 ## Data set included in services
 

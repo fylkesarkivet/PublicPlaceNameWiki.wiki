@@ -65,4 +65,5 @@ This data set is published trough these profiles:
 This data set is presented as content through these services:
 
 * [Webarkivet for stadnamn](https://stadnamn.fylkesarkivet.no/)
+* [Fylkesatlas (Map layer: Kultur og historie / Stadnamn)](https://www.fylkesatlas.no/)
 * TODO: Reestablish data stream to [Europeana Collections (europeana.eu)](https://www.europeana.eu/portal/en)

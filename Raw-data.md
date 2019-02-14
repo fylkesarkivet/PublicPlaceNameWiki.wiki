@@ -58,7 +58,7 @@ This data set is published trough these profiles:
 
 * [This publicly available GitHub wiki document](https://github.com/fylkesarkivet/PublicPlacenameWiki/wiki/Raw-data)
 * [Åpne offentlige data i Norge (data.norge.no)](https://data.norge.no/data/sogn-og-fjordane-fylkeskommune/metadata-om-stadnamn-fr%C3%A5-fylkesarkivet-i-sogn-og-fjordane)
-* TODO: Felles datakatalog (fellesdatakatalog.brreg.no)
+* [Felles datakatalog (fellesdatakatalog.brreg.no)](https://fellesdatakatalog.brreg.no/datasets/b2e26db1-87e3-40c0-9a34-e02b72be900c)
 
 ## Data set included in services
 

@@ -1,4 +1,4 @@
-Her er skjema for redigering av stadnamn den 03.09.2018:
+Her er skjema for redigering av stadnamn den 13.05.2019:
 
 ![2019-05-13 - Stadnamn skjema for redigering](2019-05-13-Stadnamn-skjema-for-redigering.PNG)
 

@@ -128,8 +128,8 @@ Namn på kart.
 ## 42. Rute (Kartrute)
 Reknast frå venstre øvst: bortover a, b, c osb., nedover 1,2,3 osb.
 
-## 43. Kopier til nytt skjema
-Dette er ein knapp. Her trykkjer filologen for å sleppe å skrive inn opplysningar som gjeld fleire namn. (felta … til …)
+## 43. Knapp: Kopier til nytt skjema
+Her trykkjer filologen for å sleppe å skrive inn opplysningar som gjeld fleire namn. (felta … til …)
 
 ## 44. MGardNok
 Blir automatisk fylt ut viss namnet er lagt inn med gardsnummer, består av kommunenummer + gardsnummer. (Dette stemmer ikkje i dag.)
@@ -146,14 +146,14 @@ Desse koordinata kjem frå Fylkesatlas.no.
 ## 49 & 50. Breddegrad & Lengdegrad - WGS 84 (EPSG:4326)
 Desse felta vert rekna automatisk ut etter koordinata frå WGS 84 (EPSG:32633) / UTM33.
 
-## 51. Lagre endringar
+## 51. Knapp: Lagre endringar
 Her lagrar ein endringar som er gjort i namneposten.
 
-## 52. Slett namnet
+## 52. Knapp: Slett namnet
 Her kan ein slette heile namneposten. Ein får kontroll-spørsmål om ein verkeleg vil slette namneposten.
 
-## 53. Dokumentasjon
+## 53. Lenke til dokumentasjon
 Snarveg-lenke til denne dokumentasjonen.
 
-## 54. 
+## 54. Lenke til stadnamn-søkeside
 Snarveg-lenke til stadnamn-søkeside der kartnummeret, frå stadnamnet, er fylt ut.

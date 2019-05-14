@@ -1,1 +1,1 @@
-[Link to document](https://github.com/fylkesarkivet/PublicPlaceNameWiki/blob/master/Assets/2008-Fr%C3%A5-Gygrekjeften-til-Gygrer%C3%B8vi.pdf)
+Året 2008 vart det publisert ein prosjektrapport, [Frå Gygrekjeften til Gygrarøvi – Ei nettreise i natur og kultur](https://github.com/fylkesarkivet/PublicPlaceNameWiki/blob/master/Assets/2008-Fr%C3%A5-Gygrekjeften-til-Gygrer%C3%B8vi.pdf). Denne inneheld mykje dokumentasjon som er relevant for [Webarkivet for stadnamn](https://stadnamn.fylkesarkivet.no/). Spesielt kapittel 4, 5 og 6, samt vedlegg om N-kodar og K-kodar.

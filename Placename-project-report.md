@@ -1,0 +1,1 @@
+[Link to document](https://www.fylkesarkivet.no/getfile.php/3818054.2469.vaewrvvqbx/Fr%C3%A5+Gygrekjeften+til+Gygrer%C3%B8vi..pdf)

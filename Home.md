@@ -1,1 +1,1 @@
-Welcome to the PublicPlaceNameWiki wiki!
+Dette er ein wiki for dokumentasjon av [Webarkivet for stadnamn](https://stadnamn.fylkesarkivet.no/).

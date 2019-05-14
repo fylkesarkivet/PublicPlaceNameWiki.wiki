@@ -1,1 +1,1 @@
-[Link to document](2008-Frå-Gygrekjeften-til-Gygrerøvi.pdf)
+[Link to document](https://github.com/fylkesarkivet/PublicPlaceNameWiki/blob/master/Assets/2008-Fr%C3%A5-Gygrekjeften-til-Gygrer%C3%B8vi.pdf)

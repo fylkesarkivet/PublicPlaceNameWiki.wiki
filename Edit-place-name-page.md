@@ -33,7 +33,7 @@ Tyder alternativ form på stadnamnet, dersom det er forskjellige namneformer for
 Truleg ein generell ymsepost for uttale, der ein m.a. kan setje inn opplysningar frå andre kjelder. Ikkje eller lite brukt.
 
 ## 11 Fonskr (Fonemskrift)
-Eit slag enkel lydskrift som kan skrivast på eit vanleg datatastatur. Fylkesarkivet nyttar Sandøy, Helge: Transkripsjonssystem til norske stadnamnbase : Innføring i transkripsjonsstandarden og katalog over dei fonologiske systema i stadnamnbasen. Bergen. Nordisk institutt, UiB. 1987. Her finn ein eige oppsett for mange av kommunane i Sogn og Fjordane (og heile landet).
+Eit slag enkel lydskrift som kan skrivast på eit vanleg datatastatur. Fylkesarkivet nyttar Sandøy, Helge: Transkripsjonssystem til norsk stadnamnbase : Innføring i transkripsjonsstandarden og katalog over dei fonologiske systema i stadnamnbasen. Bergen. Nordisk institutt, UiB. 1987. Her finn ein eit eige uttale-oppsett for mange av kommunane i Sogn og Fjordane (og heile landet).
 
 ## 12. Altutt (Alternativ uttale)
 N/A
@@ -42,13 +42,13 @@ N/A
 Utarbeida til innsamlinga i 1985/86. Eit kodesystem for natur-forma på staden. Denne koden set vi berre på viss merknadsfeltet inneheld opplysning om naturforma.
 
 ## 14. Kulturkode 1
-Utarbeida til innsamlinga i 1985/86. Dette er kode for kulturforma eller den menneskelege bruken av staden. Den blir berre nytta viss merknadsfeltet har opplysningar om bruk. Kulturkode 1: Tidlegare bruk. 
+Utarbeida til innsamlinga i 1985/86. Dette er kode for kulturforma eller den menneskelege bruken av staden. Den blir berre nytta viss merknadsfeltet har opplysningar om bruk. Kulturkode 1: Tidlegare bruk, t.d. kornåker, lauving. 
 
 ## 15. Kulturkode 2
-Notidig bruk. (t.d. før potetåker, no slåtteeng). Denne er også avhengig av merknadsfeltet.
+Notidig bruk. (t.d. før potetåker, kulturkode 1, no slåtteeng, kulturkode 2). Denne er også avhengig av opplysningane i merknadsfeltet.
 
 ## 16. Merknad
-Det vi ynskjer oss her er naturform, tidlegare bruk og notidig bruk. Vi ynskjer oss også segner og soger med tilknyting til staden. Dette er eit svært stort felt, plass til ca. 1 000 teikn.
+Det vi ynskjer oss her er naturform, tidlegare bruk og notidig bruk. Vi ynskjer oss også segner og soger med tilknyting til staden. Dette er eit svært stort felt, med plass til ca. 1 000 teikn.
 
 ## 17. Notat
 Dette kan filologen nytte om han eller ho t.d. er usikker på normering, om lyd-opptaket ikkje er klart nok, eller om informanten normaliserer. Også brukt til alternativt namn på same plassen.
@@ -57,7 +57,7 @@ Dette kan filologen nytte om han eller ho t.d. er usikker på normering, om lyd-
 Dette fyller ein ut berre viss det er oppført i stadnamnlista. Det er ikkje mykje brukt. Eks. På (Storefjellet) i (Vetledalen) oppi (Skåri) nedi (Botnen).
 
 ## 19. Kas (Kasus)
-Brukast om ein har dativform av namnet i tillegg.
+Brukast om ein har dativform eller akkusativform av namnet i tillegg.
 
 ## 20. Ledd (Leddanalyse)
 N/A
@@ -75,7 +75,7 @@ N/A
 Opphavet til namnet – språkutvikling. Felt for forsking.
 
 ## 25. Litteratur
-Ser at Gunnar U. har nytta feltet når han har lagt ut namn for andre (for Brynjar Takle). Eg, Randi Melvær, har byrja å bruke det viss eg endrar på opplysningar etter informantar.
+Ser at Gunnar U. har nytta feltet når han har lagt ut namn for andre (for Brynjar Takle). Eg, Randi Melvær, har byrja å bruke det viss eg endrar på opplysningar etter opplysningar frå namngjevne informantar.
 
 ## 26. ANamn (Alternativt namn)
 Finn ein del slike, m.a. på fjell.
@@ -87,7 +87,7 @@ Segner og anna minnestoff knytt til namnet eller opphavet. Slikt stoff er ført 
 Norsk, samisk, andre.
 
 ## 29. OppsForm (Oppskrivarform)
-Her kjem oppskrivarforma inn for stadnamn som blir publisert via fylkesatlas, på informasjonslaget «ikkje handsama av filolog». (Felt 6) Oppskr. er oppskrivarforma i stadnamnlistene som filologen handsamar.)
+Her kjem oppskrivarforma inn for stadnamn som blir publisert av friviljuge via fylkesatlas, på informasjonslaget «ikkje handsama av filolog». (Felt 6) Oppskr. er oppskrivarforma i stadnamnlistene som filologen handsamar.)
 
 ## 30. GardsNr (Gardsnummer)
 Nummeret på namnegarden eller matrikkelgarden.
@@ -96,37 +96,37 @@ Nummeret på namnegarden eller matrikkelgarden.
 Nummeret på bruket under namnegarden eller matrikkelgarden.
 
 ## 32. Gardsnamn
-Namn på matrikkelgarden.
+Namn på matrikkelgarden, det offisielle gardsnamnet.
 
 ## 33. KommuneNr (Kommunenummer)
 N/A
 
 ## 34. Kommune
-Namn på kommune.
+Namn på kommunen.
 
 ## 35. Fylke
-Namn på fylke.
+Namn på fylket.
 
 ## 36. TilvisningsNr (Tilvisningsnummer)
 Plassering av namnelistene i magasinet i omslag og legg. A300 står for stadnamnsamlinga, o336 er omslag 336, l1 er legg 1.
 
 ## 37. BandNr (Bandnummer)
-Kvart lyd-opptak har eit nummer for kvar kassettbandside eller digital-fil.
+Kvart lyd-opptak har eit nummer for kvar kassettbandside eller digitale lydfil.
 
 ## 38. Informant
-Namnet på den som har kome med namneopplysningane. Skal helst skrivast invertert men det er gjort litt forskjellig.
+Namnet på den som har kome med namneopplysningane. Skal helst skrivast invertert men det er gjort litt forskjellig. Her skal det helst stå Monsen, Petra men kan vere skriven Petra Monsen.
 
 ## 39. Oppskrivar
-Namnet på den som har samla inn dette namnet. Skal helst skrivast invertert, men det er gjort litt forskjellig.
+Namnet på den som har samla inn dette namnet. Skal helst skrivast invertert, men det er gjort litt forskjellig. Sjå forklaringa til felt 39.
 
 ## 40. Kartnummer
-For økonomisk kartverk er dette to bokstavar og fem siffer, for fjellkart fire vanlege tal og romartal frå I til IV.
+For økonomisk kartverk er dette to bokstavar og fem siffer (ikkje mellomrom), for fjellkart fire vanlege tal, - (bindestrek) og så romartal frå I til IV.(Ingen mellomrom her heller).
 
 ## 41. Kartnamn
-Namn på kart.
+Namn på kartet.
 
 ## 42. Rute (Kartrute)
-Reknast frå venstre øvst: bortover a, b, c osb., nedover 1,2,3 osb.
+Reknast frå hjørnet øvst til venstre: bortover a, b, c osb., nedover 1,2,3 osb.
 
 ## 43. Knapp: Kopier til nytt skjema
 Her trykkjer filologen for å sleppe å skrive inn opplysningar som gjeld fleire namn. (felta … til …)
@@ -135,7 +135,7 @@ Her trykkjer filologen for å sleppe å skrive inn opplysningar som gjeld fleire
 Blir automatisk fylt ut viss namnet er lagt inn med gardsnummer, består av kommunenummer + gardsnummer. (Dette stemmer ikkje i dag.)
 
 ## 45. Lydfil
-Felt for publisert lyd.
+Felt for publisert lyd, fire siffer.
 
 ## 46. Internetbilete
 Felt for foto.
